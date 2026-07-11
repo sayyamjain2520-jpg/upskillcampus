@@ -1,27 +1,6 @@
 import java.util.*;
 import java.text.SimpleDateFormat;
 
-/*
- * ==========================================================
- *  BANKING INFORMATION SYSTEM
- *  Core Java Internship Project - UpskillCampus & UCT
- *  Author : Sayyam
- * ==========================================================
- *
- *  A simple console-based Banking application that allows:
- *   - Creating a new bank account
- *   - Depositing money
- *   - Withdrawing money (with balance check)
- *   - Checking account balance
- *   - Viewing mini transaction statement
- *   - Transferring money between two accounts
- *   - Closing an account
- *
- *  Concepts used: OOP (Classes/Objects), Collections (HashMap),
- *  Exception Handling, ArrayList, Scanner, Switch-case menu.
- * ==========================================================
- */
-
 public class BankingInformationSystem {
 
     public static void main(String[] args) {
@@ -29,9 +8,9 @@ public class BankingInformationSystem {
         Scanner sc = new Scanner(System.in);
         int choice;
 
-        System.out.println("=================================================");
+        System.out.println("========");
         System.out.println("       WELCOME TO SAYYAM'S BANKING SYSTEM       ");
-        System.out.println("=================================================");
+        System.out.println("========");
 
         do {
             printMenu();
@@ -110,7 +89,6 @@ public class BankingInformationSystem {
     }
 }
 
-/* ------------------ Bank class handles all operations ------------------ */
 class Bank {
     private Map<String, Account> accounts = new HashMap<>();
     private int accountCounter = 1001;
@@ -239,7 +217,6 @@ class Bank {
     }
 }
 
-/* ------------------ Account class represents a single bank account ------------------ */
 class Account {
     private String accountNumber;
     private String holderName;
